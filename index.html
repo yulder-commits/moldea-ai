@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Moldea AI — De STL a molde de vela, con IA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Outfit:wght@360;420;520;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="nav">
+    <a class="brand" href="./index.html">
+      <span class="logo">M</span>
+      Moldea <em>AI</em>
+    </a>
+    <nav>
+      <a href="#producto">Producto</a>
+      <a href="#vs">vs Moldboxer</a>
+      <a href="#precios">Precios</a>
+    </nav>
+    <a class="btn btn-primary" href="./app.html">Abrir estudio</a>
+  </header>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">SaaS de moldes · 100% en el navegador</p>
+      <h1>De modelo 3D a molde de vela <em>listo para imprimir</em>, guiado por IA.</h1>
+      <p class="lede">Sin instalar Blender. Subes un STL, la IA propone el sistema de molde, el plano de corte, el canal de mecha y el volumen de silicona.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="./app.html">Probar el estudio gratis</a>
+        <a class="btn btn-ghost" href="#producto">Ver cómo funciona</a>
+      </div>
+    </section>
+    <section id="producto" class="grid-3">
+      <article><h3>1. Analiza el master</h3><p>Lee bounding box y recomienda caja, bandeja, 2 partes o molde directo.</p></article>
+      <article><h3>2. Piensa en velas</h3><p>Orificio de mecha, pico de vaciado y costo de silicona/cera.</p></article>
+      <article><h3>3. Habla con el molde</h3><p>“Hazlo de 2 partes, pared 3 mm, mecha central”.</p></article>
+    </section>
+    <section id="vs" class="compare">
+      <h2>Qué mejora respecto a Moldboxer</h2>
+      <table><thead><tr><th></th><th>Moldboxer</th><th>Moldea AI</th></tr></thead>
+      <tbody>
+        <tr><td>Instalación</td><td>Blender / app</td><td>Navegador</td></tr>
+        <tr><td>IA</td><td>Manual</td><td>Análisis + chat</td></tr>
+        <tr><td>Velas</td><td>Uso general</td><td>Mecha + cera + costo</td></tr>
+      </tbody></table>
+      <p class="note">Prototipo: caja paramétrica. El motor CSG orgánico es el siguiente paso.</p>
+    </section>
+    <section id="precios" class="pricing">
+      <h2>Planes</h2>
+      <div class="grid-3">
+        <article class="card"><h3>Taller</h3><p class="price">Gratis</p><a class="btn btn-ghost" href="./app.html">Empezar</a></article>
+        <article class="card featured"><h3>Studio</h3><p class="price">19 USD<span>/mes</span></p><a class="btn btn-primary" href="./app.html">Usar demo</a></article>
+        <article class="card"><h3>Taller Pro</h3><p class="price">49 USD<span>/mes</span></p><a class="btn btn-ghost" href="./app.html">Ver producto</a></article>
+      </div>
+    </section>
+  </main>
+  <footer><p>Moldea AI · prototipo 2026</p></footer>
+</body>
+</html>
